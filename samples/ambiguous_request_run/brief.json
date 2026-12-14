@@ -1,0 +1,286 @@
+{
+  "request": {
+    "raw_input": "Engineer, Texas",
+    "role": "Java Developer",
+    "location": "Dallas",
+    "country": "us",
+    "seniority": "Engineer",
+    "work_mode": null,
+    "currency": "USD"
+  },
+  "search_plan": {
+    "title_variants": [
+      "Java Developer",
+      "Senior Java Developer",
+      "Java Software Engineer",
+      "Lead Java Developer"
+    ],
+    "location": "Dallas",
+    "country": "us",
+    "date_days": 45,
+    "target_postings": 50,
+    "seniority": null,
+    "work_mode": null,
+    "notes": "Any work mode accepted, including remote and on-site options. Salary in USD. 30 days posting duration. Targeting 50 postings. "
+  },
+  "collection": {
+    "source": "adzuna",
+    "retrieved_count": 53,
+    "unique_relevant_count": 48,
+    "irrelevant_dropped_count": 0,
+    "retries": 1,
+    "status": "success"
+  },
+  "demand": {
+    "status": "ok",
+    "total_postings": 48,
+    "recent_7d_count": 25,
+    "recent_14d_count": 34,
+    "unique_employers_count": 35,
+    "top_employers": [
+      {
+        "company": "InfoVision, Inc.",
+        "count": 3
+      },
+      {
+        "company": "Hexaware Technologies, Inc",
+        "count": 3
+      },
+      {
+        "company": "Conduent",
+        "count": 2
+      },
+      {
+        "company": "HyrUS Inc.",
+        "count": 2
+      },
+      {
+        "company": "AQUA Information Systems, Inc.",
+        "count": 2
+      }
+    ],
+    "confidence": "High",
+    "summary": "Collected 48 unique postings (25 within 7 days, 34 within 14 days) across 35 named employers.",
+    "error": null
+  },
+  "salary": {
+    "status": "ok",
+    "currency": "USD",
+    "sample_size": 1,
+    "predicted_excluded_count": 47,
+    "mixed_currency_excluded_count": 0,
+    "range_count": 1,
+    "monthly_converted_count": 0,
+    "hourly_converted_count": 0,
+    "description_extracted_count": 0,
+    "disclosure_rate": 0.0208,
+    "min_salary": 147925.0,
+    "p25_salary": 147925.0,
+    "median_salary": 147925.0,
+    "p75_salary": 147925.0,
+    "max_salary": 147925.0,
+    "confidence": "Low",
+    "summary": "1/48 postings (2%) disclose USD pay; annualized median is $147,925 (IQR $147,925 \u2013 $147,925).",
+    "error": null
+  },
+  "skills": {
+    "status": "ok",
+    "analysed_postings": 48,
+    "top_skills": [
+      {
+        "skill": "Java",
+        "count": 48,
+        "percentage": 100.0,
+        "variants_seen": [
+          "java"
+        ]
+      },
+      {
+        "skill": "Spring Boot",
+        "count": 25,
+        "percentage": 52.1,
+        "variants_seen": [
+          "spring boot"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "count": 7,
+        "percentage": 14.6,
+        "variants_seen": [
+          "rest api",
+          "rest apis",
+          "restful apis"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "count": 6,
+        "percentage": 12.5,
+        "variants_seen": [
+          "aws"
+        ]
+      },
+      {
+        "skill": "Agile",
+        "count": 5,
+        "percentage": 10.4,
+        "variants_seen": [
+          "agile"
+        ]
+      },
+      {
+        "skill": "React",
+        "count": 4,
+        "percentage": 8.3,
+        "variants_seen": [
+          "react"
+        ]
+      },
+      {
+        "skill": "JavaScript",
+        "count": 3,
+        "percentage": 6.2,
+        "variants_seen": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "skill": "Kafka",
+        "count": 3,
+        "percentage": 6.2,
+        "variants_seen": [
+          "kafka"
+        ]
+      },
+      {
+        "skill": "SQL",
+        "count": 3,
+        "percentage": 6.2,
+        "variants_seen": [
+          "sql"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "count": 2,
+        "percentage": 4.2,
+        "variants_seen": [
+          "docker"
+        ]
+      },
+      {
+        "skill": "Git",
+        "count": 2,
+        "percentage": 4.2,
+        "variants_seen": [
+          "git"
+        ]
+      },
+      {
+        "skill": "Google Cloud",
+        "count": 2,
+        "percentage": 4.2,
+        "variants_seen": [
+          "gcp",
+          "google cloud"
+        ]
+      },
+      {
+        "skill": "Jira",
+        "count": 2,
+        "percentage": 4.2,
+        "variants_seen": [
+          "jira"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 2,
+        "percentage": 4.2,
+        "variants_seen": [
+          "kubernetes"
+        ]
+      },
+      {
+        "skill": "LLM",
+        "count": 2,
+        "percentage": 4.2,
+        "variants_seen": [
+          "llm"
+        ]
+      }
+    ],
+    "confidence": "High",
+    "summary": "Top requested skills across 48 postings: Java (48/48), Spring Boot (25/48), REST APIs (7/48), AWS (6/48), Agile (5/48).",
+    "error": null
+  },
+  "synthesis": {
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "Active demand (48 postings across 35 employers, 71% within 14 days) with limited salary transparency means competitive compensation and targeted skill positioning matter.",
+    "executive_summary": "Market scan for Engineer Java Developer in Dallas analysed 48 unique postings. Hiring outlook is Competitive: Active demand (48 postings across 35 employers, 71% within 14 days) with limited salary transparency means competitive compensation and targeted skill positioning matter.",
+    "suggested_title": "Engineer Java Developer",
+    "suggested_salary_band": "Directional only: ~$147,925 annual (thin sample n=1)",
+    "priority_skills": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "AWS",
+      "Agile",
+      "React"
+    ],
+    "insights": [
+      {
+        "dimension": "demand",
+        "finding": "Collected 48 unique postings (25 within 7 days, 34 within 14 days) across 35 named employers.",
+        "evidence_count": 48,
+        "confidence": "High"
+      },
+      {
+        "dimension": "compensation",
+        "finding": "1/48 postings (2%) disclose USD pay; annualized median is $147,925 (IQR $147,925 \u2013 $147,925).",
+        "evidence_count": 1,
+        "confidence": "Low"
+      },
+      {
+        "dimension": "skills",
+        "finding": "Top requested skills across 48 postings: Java (48/48), Spring Boot (25/48), REST APIs (7/48), AWS (6/48), Agile (5/48).",
+        "evidence_count": 48,
+        "confidence": "High"
+      }
+    ]
+  },
+  "run_notes": {
+    "clarification_questions": [
+      "Which engineering discipline?",
+      "Entire Texas or a specific city?"
+    ],
+    "clarification_answers": [
+      "java developer",
+      "dallas"
+    ],
+    "search_queries_used": [
+      "Java Developer Engineer @ Dallas (us, 30d, max 50)",
+      "Java Developer @ Dallas (us, 45d, max 50)"
+    ],
+    "collection_attempts": 2,
+    "raw_count": 53,
+    "unique_count": 48,
+    "assumptions": [
+      "Dropped seniority filter 'Engineer' during search broadening.",
+      "Broadened search window from 30 to 45 days due to low volume.",
+      "Added broader core role keyword 'Developer'.",
+      "Salary ranges (1 postings) use midpoint (min+max)/2.",
+      "Excluded 47 ML-predicted Adzuna salary records.",
+      "Skill extraction used curated deterministic alias matching across posting snippets."
+    ],
+    "limitations": [
+      "Job postings reflect active online listings, not total candidate supply."
+    ],
+    "warnings": [
+      "LLM summary contradicted verified metrics; used deterministic summary template."
+    ],
+    "errors": []
+  }
+}

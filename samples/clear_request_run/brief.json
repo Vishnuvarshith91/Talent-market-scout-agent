@@ -1,0 +1,215 @@
+{
+  "request": {
+    "raw_input": "Data Analyst, Bangalore",
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "country": "in",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null
+  },
+  "search_plan": {
+    "title_variants": [
+      "Data Analyst",
+      "Data Analysis Specialist",
+      "Business Intelligence Analyst"
+    ],
+    "location": "Bangalore",
+    "country": "in",
+    "date_days": 30,
+    "target_postings": 50,
+    "seniority": null,
+    "work_mode": null,
+    "notes": "Default currency applied for search results. Search duration: 30 days. Target postings: 50."
+  },
+  "collection": {
+    "source": "adzuna",
+    "retrieved_count": 50,
+    "unique_relevant_count": 49,
+    "irrelevant_dropped_count": 0,
+    "retries": 0,
+    "status": "success"
+  },
+  "demand": {
+    "status": "ok",
+    "total_postings": 49,
+    "recent_7d_count": 19,
+    "recent_14d_count": 37,
+    "unique_employers_count": 44,
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "count": 3
+      },
+      {
+        "company": "Smiths Detection",
+        "count": 2
+      },
+      {
+        "company": "Target",
+        "count": 2
+      },
+      {
+        "company": "Euromonitor",
+        "count": 2
+      },
+      {
+        "company": "India\u2019s first online school",
+        "count": 1
+      }
+    ],
+    "confidence": "High",
+    "summary": "Collected 49 unique postings (19 within 7 days, 37 within 14 days) across 44 named employers.",
+    "error": null
+  },
+  "salary": {
+    "status": "ok",
+    "currency": "INR",
+    "sample_size": 5,
+    "predicted_excluded_count": 0,
+    "mixed_currency_excluded_count": 1,
+    "range_count": 4,
+    "monthly_converted_count": 0,
+    "hourly_converted_count": 0,
+    "description_extracted_count": 1,
+    "disclosure_rate": 0.102,
+    "min_salary": 600000.0,
+    "p25_salary": 1450000.0,
+    "median_salary": 1500000.0,
+    "p75_salary": 1600000.0,
+    "max_salary": 1950000.0,
+    "confidence": "Medium",
+    "summary": "5/49 postings (10%) disclose INR pay; annualized median is \u20b915,00,000 (\u20b915.00 LPA) (IQR \u20b914,50,000 \u2013 \u20b916,00,000).",
+    "error": null
+  },
+  "skills": {
+    "status": "ok",
+    "analysed_postings": 49,
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "count": 4,
+        "percentage": 8.2,
+        "variants_seen": [
+          "sql"
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "count": 2,
+        "percentage": 4.1,
+        "variants_seen": [
+          "power bi"
+        ]
+      },
+      {
+        "skill": "Python",
+        "count": 2,
+        "percentage": 4.1,
+        "variants_seen": [
+          "python"
+        ]
+      },
+      {
+        "skill": "Agile",
+        "count": 1,
+        "percentage": 2.0,
+        "variants_seen": [
+          "agile"
+        ]
+      },
+      {
+        "skill": "Azure",
+        "count": 1,
+        "percentage": 2.0,
+        "variants_seen": [
+          "azure"
+        ]
+      },
+      {
+        "skill": "Databricks",
+        "count": 1,
+        "percentage": 2.0,
+        "variants_seen": [
+          "databricks"
+        ]
+      },
+      {
+        "skill": "ETL",
+        "count": 1,
+        "percentage": 2.0,
+        "variants_seen": [
+          "elt",
+          "etl"
+        ]
+      },
+      {
+        "skill": "Spark",
+        "count": 1,
+        "percentage": 2.0,
+        "variants_seen": [
+          "pyspark"
+        ]
+      }
+    ],
+    "confidence": "High",
+    "summary": "Top requested skills across 49 postings: SQL (4/49), Power BI (2/49), Python (2/49), Agile (1/49), Azure (1/49).",
+    "error": null
+  },
+  "synthesis": {
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "Active demand (49 postings across 44 employers, 76% within 14 days) with limited salary transparency means competitive compensation and targeted skill positioning matter.",
+    "executive_summary": "The Bangalore market for Data Analysts is highly competitive, with 49 unique job postings collected across 44 employers in a short span of 14 days. The median annual salary for this role is \u20b915,00,000, with a range of \u20b914,50,000 to \u20b916,00,000. Employers are seeking candidates with skills in SQL, Power BI, Python, Agile, and Azure.",
+    "suggested_title": "Data Analyst",
+    "suggested_salary_band": "\u20b914,50,000 \u2013 \u20b916,00,000 annual (median \u20b915,00,000 (\u20b915.00 LPA), n=5)",
+    "priority_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Agile",
+      "Azure",
+      "Databricks"
+    ],
+    "insights": [
+      {
+        "dimension": "demand",
+        "finding": "Collected 49 unique postings (19 within 7 days, 37 within 14 days) across 44 named employers.",
+        "evidence_count": 49,
+        "confidence": "High"
+      },
+      {
+        "dimension": "compensation",
+        "finding": "5/49 postings (10%) disclose INR pay; annualized median is \u20b915,00,000 (\u20b915.00 LPA) (IQR \u20b914,50,000 \u2013 \u20b916,00,000).",
+        "evidence_count": 5,
+        "confidence": "Medium"
+      },
+      {
+        "dimension": "skills",
+        "finding": "Top requested skills across 49 postings: SQL (4/49), Power BI (2/49), Python (2/49), Agile (1/49), Azure (1/49).",
+        "evidence_count": 49,
+        "confidence": "High"
+      }
+    ]
+  },
+  "run_notes": {
+    "clarification_questions": [],
+    "clarification_answers": [],
+    "search_queries_used": [
+      "Data Analyst @ Bangalore (in, 30d, max 50)"
+    ],
+    "collection_attempts": 1,
+    "raw_count": 50,
+    "unique_count": 49,
+    "assumptions": [
+      "Salary ranges (4 postings) use midpoint (min+max)/2.",
+      "Extracted 1 disclosed salary observation(s) from job descriptions.",
+      "Excluded 1 posting(s) with non-INR currency.",
+      "Skill extraction used curated deterministic alias matching across posting snippets."
+    ],
+    "limitations": [
+      "Job postings reflect active online listings, not total candidate supply."
+    ],
+    "warnings": [],
+    "errors": []
+  }
+}

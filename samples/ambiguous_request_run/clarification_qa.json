@@ -1,0 +1,11 @@
+{
+  "query": "Engineer, Texas",
+  "questions": [
+    "Which engineering discipline?",
+    "Entire Texas or a specific city?"
+  ],
+  "answers": [
+    "java developer",
+    "dallas"
+  ]
+}
