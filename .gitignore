@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Assessment & internal planning/audit docs (must not be pushed to public repo)
+plan/
+PROJECT_PLAN.md
+Scout_Agent_Audit_and_Rebuild_Report.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
